@@ -29,3 +29,9 @@ pnpm preview
 ```bash
 pnpm lint
 ```
+
+## Licence
+
+Le code source est sous [licence MIT](LICENSE).
+
+Les sons du dossier `public/sounds` n'en font pas partie : ils restent la propriété de leurs auteurs respectifs.

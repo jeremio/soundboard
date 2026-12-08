@@ -88,6 +88,7 @@
 </template>
 
 <script setup lang="ts">
+import { computed, onMounted, onUnmounted } from 'vue'
 import { useAudioPlayer } from '~/composables/useAudioPlayer'
 import { useTimer } from '~/composables/useTimer'
 

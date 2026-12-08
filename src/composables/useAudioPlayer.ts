@@ -1,3 +1,4 @@
+import type { Ref } from 'vue'
 import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
 
 interface UseAudioPlayerOptions {

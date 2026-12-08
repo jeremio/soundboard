@@ -22,6 +22,7 @@
 <script setup lang="ts">
 import type { Category } from '~/types/Category'
 import type { MySound, MySoundWithoutId } from '~/types/MySound'
+import { onMounted, ref } from 'vue'
 import soundsData from '~/assets/sounds.json'
 import Grid from '~/components/board/Grid.vue'
 import SearchTools from '~/components/board/SearchTools.vue'

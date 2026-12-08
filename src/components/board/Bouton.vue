@@ -36,6 +36,7 @@
 
 <script setup lang="ts">
 import type { MySound } from '~/types/MySound'
+import { computed, ref } from 'vue'
 import copySVG from '~/assets/copy.svg'
 import ProgressBar from '~/components/board/ProgressBar.vue'
 import Toast from '~/components/board/Toast.vue'

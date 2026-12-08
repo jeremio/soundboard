@@ -12,6 +12,7 @@
 <script setup lang="ts">
 import type { Category } from '~/types/Category'
 import type { MySound } from '~/types/MySound'
+import { computed } from 'vue'
 import Bouton from '~/components/board/Bouton.vue'
 
 const props = defineProps<{

@@ -18,4 +18,10 @@ export default antfu(
       'no-console': ['warn', { allow: ['warn', 'error'] }],
     },
   },
+  {
+    // Style de la v10 ecarte : il coupe chaque ternaire et deplie chaque tableau d'un seul objet.
+    rules: {
+      'antfu/reasonable-newline': 'off',
+    },
+  },
 )
